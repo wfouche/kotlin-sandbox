@@ -10,6 +10,7 @@ settings:
 dependencies:
   - $kotlin.reflect
   - $spring.boot.starter
+  - $spring.boot.starter.web
 
 test-dependencies:
   - $spring.boot.starter.test
