@@ -13,9 +13,9 @@ dependencies:
   - $kotlin.reflect
   - $spring.boot.starter
   - $spring.boot.starter.web
-  - com.julien-dubois.bootui:bootui-spring-boot-starter:2.8.0
   - $spring.boot.devtools
   - $kotlin.serialization.json
+  - com.julien-dubois.bootui:bootui-spring-boot-starter:2.8.0
 
 test-dependencies:
   - $spring.boot.starter.test
