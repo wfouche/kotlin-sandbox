@@ -1,4 +1,4 @@
 [tools]
 java = "temurin-25"
 jbang = "latest"
-kotlin-toolchain = "latest"
+#kotlin-toolchain = "latest"
