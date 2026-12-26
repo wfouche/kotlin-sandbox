@@ -2,3 +2,7 @@
 java = "temurin-25"
 jbang = "latest"
 kotlin-toolchain = "latest"
+"github:Kotlin/ktfmt" = "latest"
+
+[tasks.ktfmt]
+run = "ktfmt ./src/"

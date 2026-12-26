@@ -6,6 +6,5 @@ import org.springframework.web.bind.annotation.RestController
 @RestController
 class HelloController {
 
-    @GetMapping("/hello")
-    fun hello(): String = "Hello, Spring Boot!"
+  @GetMapping("/hello") fun hello(): String = "Hello, Spring Boot!"
 }
