@@ -6,6 +6,8 @@ settings:
     version: 4.2.1
   jvm:
     mainClass: org.jetbrains.amper.spring.MainKt
+  kotlin:
+    serialization: enabled # configures the compiler and serialization runtime library
 
 dependencies:
   - $kotlin.reflect
@@ -13,6 +15,7 @@ dependencies:
   - $spring.boot.starter.web
   - com.julien-dubois.bootui:bootui-spring-boot-starter:2.8.0
   - $spring.boot.devtools
+  - $kotlin.serialization.json
 
 test-dependencies:
   - $spring.boot.starter.test
