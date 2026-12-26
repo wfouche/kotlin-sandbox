@@ -1,7 +1,9 @@
 product: jvm/app
 
 settings:
-  springBoot: enabled
+  springBoot:
+    enabled: true
+    version: 4.2.1
   jvm:
     mainClass: org.jetbrains.amper.spring.MainKt
 
