@@ -4,5 +4,5 @@ jbang = "latest"
 kotlin-toolchain = "latest"
 "github:Kotlin/ktfmt" = "latest"
 
-[tasks.ktfmt]
+[tasks.run-ktfmt]
 run = "ktfmt ./src/"
